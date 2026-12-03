@@ -4,6 +4,15 @@
 
 How can a distribution-system operator use electricity prices to mobilize independently controlled storage after a storm? This MATLAB/Python simulator evaluates the trade-offs among unserved energy, incentive payments, and critical-load continuity as feeder connectivity changes.
 
+## Fixed vs. optimized prices in the 33-bus typhoon case
+
+| Price strategy | Critical-load unserved energy | Other unserved energy | Incentive cost | Equivalent critical-load outage |
+| --- | ---: | ---: | ---: | ---: |
+| Fixed time-of-use tariff (S3) | 0.54 MWh | 1.88 MWh | CNY 3,790 | 4.22 h |
+| Optimized tariff, balanced solution (S4-D) | 0.12 MWh | 0.59 MWh | CNY 4,940 | 0.43 h |
+
+These are rounded values from the [same-case replay report](IEEE-33-Bus/Data/Benchmark_Detailed_Report.txt). Both strategies use the same typhoon scenario, restoration plan and storage policies. The balanced tariff improves service in this simulation at a higher incentive cost. See the [33-bus guide](IEEE-33-Bus/#run) to replay the saved tariffs with `Quick_Plot` or compare all seven strategies with `Benchmark_Runner`.
+
 ## Two case studies
 
 | Case | Scenario | Saved balanced solution |
